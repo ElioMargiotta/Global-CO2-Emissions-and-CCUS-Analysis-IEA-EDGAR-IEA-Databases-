@@ -26,7 +26,7 @@ scripts/
 
 | Dataset | Provider | Licence |
 |---------|----------|---------|
-| [IEA-EDGAR CO₂](https://edgar.jrc.ec.europa.eu/report_2025) | European Commission JRC & IEA | — |
+| [IEA-EDGAR CO₂](https://edgar.jrc.ec.europa.eu/report_2025) | European Commission JRC & IEA | CC BY-NC-ND 4.0. |
 | [CCUS Projects Database](https://www.iea.org/data-and-statistics/data-product/ccus-projects-database) | IEA, Paris | CC BY 4.0 |
 | [Clean Energy Demonstration Projects Database](https://www.iea.org/data-and-statistics/data-tools/clean-energy-demonstration-projects-database) (subsector: CCUS) | IEA, Paris | CC BY 4.0 |
 
